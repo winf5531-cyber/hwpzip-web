@@ -1,1 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://hwpzip.com/</loc><lastmod>2026-12-16</lastmod></url><url><loc>https://hwpzip.com/odt-to-hangul/</loc></url><url><loc>https://hwpzip.com/guides/hwp-file-size/</loc><lastmod>2026-12-16</lastmod></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hwpzip.com/</loc></url>
+  <url><loc>https://hwpzip.com/odt-to-hangul/</loc></url>
+  <url><loc>https://hwpzip.com/guides/hwp-file-size/</loc></url>
+  <url><loc>https://hwpzip.com/hwpx-to-hwp/</loc></url>
+  <url><loc>https://hwpzip.com/hwp-to-hwpx/</loc></url>
+  <url><loc>https://hwpzip.com/hwp-viewer/</loc></url>
+  <url><loc>https://hwpzip.com/hwp-to-pdf/</loc></url>
+  <url><loc>https://hwpzip.com/pdf-to-hwp/</loc></url>
+  <url><loc>https://hwpzip.com/merge-hwp/</loc></url>
+  <url><loc>https://hwpzip.com/split-hwp/</loc></url>
+  <url><loc>https://hwpzip.com/extract-images/</loc></url>
+  <url><loc>https://hwpzip.com/analyze-hwp/</loc></url>
+  <url><loc>https://hwpzip.com/hwp-to-word/</loc></url>
+  <url><loc>https://hwpzip.com/word-to-hwp/</loc></url>
+  <url><loc>https://hwpzip.com/character-count/</loc></url>
+  <url><loc>https://hwpzip.com/neis-counter/</loc></url>
+</urlset>
